@@ -1,4 +1,4 @@
-# Prism Insurance Data Analysis — Power BI Dashboard
+# Prism Insurance Data Analysis - Power BI Dashboard
 
 ## Situation & Task
 Insurance operations teams needed a centralized business intelligence report to track policy distribution, premium collection, claim payouts, and customer complaint patterns across **10,004 customer records** (5,003 Male, 5,001 Female) without relying on static spreadsheets.
@@ -21,7 +21,7 @@ Insurance operations teams needed a centralized business intelligence report to 
 ![Executive Dashboard](Dashboard.PNG)
 
 ## Repository Structure
-* `InsuranceProject.pbit` — Power BI template file with data model, Power Query steps, and DAX measures
-* `Dashboard.PNG` — Main executive KPI and claim analysis dashboard
-* `Data_Table_View.PNG` — Drill-down record audit view
-* `Word Cloud Report.PNG` — Customer feedback text analytics view
+* `InsuranceProject.pbit` - Power BI template file with data model, Power Query steps, and DAX measures
+* `Dashboard.PNG` - Main executive KPI and claim analysis dashboard
+* `Data_Table_View.PNG` - Drill-down record audit view
+* `Word Cloud Report.PNG` - Customer feedback text analytics view
