@@ -24,4 +24,4 @@ Insurance operations teams needed a centralized business intelligence report to 
 * `InsuranceProject.pbit` - Power BI template file with data model, Power Query steps, and DAX measures
 * `Dashboard.PNG` - Main executive KPI and claim analysis dashboard
 * `Data_Table_View.PNG` - Drill-down record audit view
-* `Word Cloud Report.PNG` - Customer feedback text analytics view
+* `Word_Cloud_Report.PNG` - Customer feedback text analytics view
